@@ -76,7 +76,7 @@ Plant-Disease-Detection/
 
 ## 👨‍💻 Author
 
-**Bharath Chilaka** *AI Researcher & Software Engineer*
+**MAMIDI PRATEEP** *AI Researcher & Software Engineer*
 
 ---
 
